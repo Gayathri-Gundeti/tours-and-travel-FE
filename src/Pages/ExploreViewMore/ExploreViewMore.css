@@ -1,0 +1,63 @@
+.exploreViewContainer {
+  font-family: "Jost", sans-serif;
+  margin: 40px 0px;
+}
+.searchGrid {
+  display: grid;
+  grid-template-columns: 6fr 3fr 3fr 3fr;
+  gap: 20px;
+}
+.searchContainer {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid rgb(211, 208, 208);
+  border-radius: 5px;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+.searchContainer input {
+  width: 100%;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  outline: none;
+}
+.searchContainer input::placeholder {
+  font-size: 14px;
+}
+/* .iconSearch {
+  font-size: 20px;
+  cursor: pointer;
+} */
+.categoryDropdown {
+  margin-top: -20px;
+}
+.categoryDropdown {
+  font-size: 14px;
+  font-weight: 500;
+  color: black;
+}
+.categoryDropdown select {
+  border: 1px solid rgb(211, 208, 208);
+  border-radius: 5px;
+  padding: 9px ;
+  width: 100%;
+  outline: none;
+}
+@media screen and (max-width:776px){
+  .searchGrid{
+    display: grid;
+    grid-template-columns: 12fr;
+  }
+}
+@media screen and (max-width:556px){
+  .searchContainer{
+    padding: 5px;
+    margin-bottom: 10px;
+    
+  }
+  .categoryDropdown select{
+    padding: 5px;
+    margin-bottom: 20px;
+  }
+}

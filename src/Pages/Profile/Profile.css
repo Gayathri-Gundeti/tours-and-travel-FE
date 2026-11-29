@@ -1,0 +1,205 @@
+.profileContainer {
+  font-family: "Jost", sans-serif;
+  margin: 30px 0px;
+}
+.profileTitle {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.profileSubContainer {
+  display: grid;
+  grid-template-columns: 3fr 9fr;
+  gap: 20px;
+  background-color: #f1f7fc;
+  border-radius: 10px;
+  padding: 30px 30px;
+}
+/* .profileLeft {
+  margin-top: 25px;
+} */
+.profileMenu {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border: 1px solid rgb(208, 209, 209);
+  border-radius: 5px;
+  padding: 8px 10px;
+  box-shadow: inset 0px 0px 10px rgba(136, 200, 218, 0.3);
+}
+.profileMenu.active {
+  background-color: #1e90ff;
+  color: white;
+}
+.profileInputGrid {
+  display: grid;
+  grid-template-columns: 12fr;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.profileInput label {
+  font-size: 14px;
+  font-weight: 500;
+}
+.profileInput input {
+  background-color: white;
+  border: 1px solid #e8e9ea;
+  outline: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  width: 100%;
+  padding: 8px;
+}
+.radioGroup {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.radioGroup input {
+  width: auto;
+  margin-right: 5px;
+}
+.btnUpdate {
+  display: flex;
+  justify-content: end;
+}
+.btnUpdate button {
+  border: none;
+  background-color: #1e90ff;
+  color: white;
+  font-size: 16px;
+  padding: 8px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.favoriteGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 4fr);
+  gap: 20px;
+}
+.historyCardGrid {
+  display: grid;
+  grid-template-columns: 6fr 6fr;
+  gap: 20px;
+}
+.historyCard {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 5px;
+  align-items: center;
+  border: 1px solid #dcdfe1;
+  background-color: white;
+  border-radius: 10px;
+  padding: 0px 10px;
+  height: 200px;
+}
+.historyCardImg {
+  width: 150px;
+  height: 150px;
+}
+.historyCardImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.historyCardContent > :first-child {
+  font-size: 20px;
+  color: black;
+  font-weight: 600;
+}
+.historyCardContent > :nth-child(2) {
+  color: #5a6f8c;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+.btnRateus button {
+  border: 1px solid #1e90ff;
+  background-color: transparent;
+  color: #1e90ff;
+  font-size: 16px;
+  padding: 8px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  width: 100%;
+}
+.rateusModal {
+  font-family: "Jost", sans-serif;
+}
+.ratingStar {
+  margin-bottom: 15px;
+}
+.writeText {
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+}
+.reviewTextarea {
+  resize: none;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid rgb(216, 216, 216);
+}
+
+@media screen and (max-width: 992px) {
+  .profileSubContainer {
+    display: grid;
+    grid-template-columns: 12fr;
+  }
+  .profileLeft {
+    display: flex;
+    gap: 10px;
+  }
+}
+@media screen and (max-width: 776px) {
+  .favoriteGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 6fr);
+  }
+  .historyCardGrid {
+    display: grid;
+    grid-template-columns: 12fr;
+  }
+}
+@media screen and (max-width: 556px) {
+  .profileSubContainer {
+    padding: 20px;
+  }
+  .profileMenu {
+    font-size: 14px;
+  }
+  .profileInput input {
+    padding: 5px;
+  }
+  .profileInput input::placeholder {
+    font-size: 12px;
+    font-weight: 500;
+  }
+  .profileTitle {
+    font-size: 20px;
+  }
+  .historyCardContent > :first-child {
+    font-size: 16px;
+  }
+  .btnRateus button {
+    padding: 5px;
+    font-size: 14px;
+  }
+}
+@media screen and (max-width: 456px) {
+  .historyCardContent > :first-child {
+    font-size: 14px;
+  }
+}

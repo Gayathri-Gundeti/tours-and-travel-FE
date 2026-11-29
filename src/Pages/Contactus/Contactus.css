@@ -1,0 +1,133 @@
+.contact-container {
+  font-family: "Jost", sans-serif;
+  margin-top: 50px;
+  margin-bottom: 40px;
+}
+.contactGrid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  /* gap: 20px; */
+  border: 1px solid #e8e9ea;
+  border-radius: 5px;
+}
+.contactLeftContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: #1e90ff; */
+  /* background-image: url("../../assets/images/contactBg1.png"); */
+  background: linear-gradient(135deg, #6ec6ff, #1e90ff);
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 5px;
+  border: 1px solid #e8e9ea;
+}
+
+.contactLeft {
+  /* background-color: #1e90ff; */
+  /* color: #1e90ff; */
+  color: black;
+}
+.contactTitle {
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.contactRight {
+  padding: 20px;
+  background-color: #f1f7fc;
+}
+
+.contactGetTitle {
+  font-size: 25px;
+  font-weight: 500;
+  color: black;
+}
+.contactGetDesc {
+  color: #5a6f8c;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.contactInput label {
+  color: black;
+  font-size: 14px;
+  font-weight: 500;
+}
+.contactInput input {
+  background-color: white;
+  border: 1px solid #e8e9ea;
+  outline: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.contactInput textarea {
+  background-color: white;
+  border: 1px solid #e8e9ea;
+  outline: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  resize: none;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.btnContactSend button {
+  border: none;
+  background-color: #1e90ff;
+  color: white;
+  font-size: 16px;
+  padding: 8px;
+  border-radius: 5px;
+  width: 100%;
+  font-weight: 500;
+}
+.btnContactSend button:hover {
+  border: 1px solid #1e90ff;
+  background-color: transparent;
+  color: #1e90ff;
+}
+@media screen and (max-width: 776px) {
+  .contactLeftContainer {
+    min-height: 300px;
+  }
+  .contactGrid {
+    display: grid;
+    grid-template-columns: 12fr;
+  }
+}
+@media screen and (max-width: 556px) {
+  .contactTitle {
+    font-size: 20px;
+  }
+  .contactGetTitle {
+    font-size: 20px;
+  }
+}
+@media screen and (max-width: 456px) {
+  .contactList {
+    font-size: 14px;
+  }
+  .contactGetTitle {
+    font-size: 18px;
+  }
+  .contactInput input {
+    padding: 8px;
+  }
+  .btnContactSend button {
+    font-size: 14px;
+  }
+}

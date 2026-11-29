@@ -1,0 +1,99 @@
+.headerContainer {
+  /* font-family: "Poppins", sans-serif; */
+  /* font-family: "Outfit", sans-serif; */
+  /* font-family: "Montserrat", sans-serif; */
+  font-family: "Jost", sans-serif;
+  background-color: #f1f7fc;
+  padding: 20px !important;
+  border-bottom: 1px solid #dce6f4;
+}
+.logoutModal {
+  font-family: "Jost", sans-serif;
+}
+.navLogo img {
+  width: 50px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+.nav-link {
+  color: #5a6f8c !important;
+  font-size: 18px;
+  font-weight: 500;
+  padding-right: 20px !important;
+}
+.nav-link:hover {
+  transform: scale(1.1);
+  color: #1e90ff !important;
+}
+.activeMenu {
+  color: #1e90ff !important;
+  border-bottom: 2px solid #ffc107 !important;
+  font-size: 18px;
+  font-weight: 600 !important;
+}
+
+/* .btnLogout {
+  background-color: #1e90ff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #ffffff;
+}
+.btnLogout:hover {
+  background-color: #007bff;
+} */
+.profileIcon {
+  font-size: 25px;
+  color: #5a6f8c;
+  cursor: pointer;
+}
+.logoutIcon {
+  font-size: 20px;
+  color: #5a6f8c;
+  cursor: pointer;
+}
+.profileIcon:hover,
+.logoutIcon:hover {
+  transform: scale(1.2);
+  color: #1e90ff;
+}
+@media screen and (max-width: 992px) {
+  .offcanvas-backdrop.show {
+    opacity: 0 !important;
+  }
+  .activeMenu {
+    color: #0e245d !important;
+    border-bottom: none !important;
+    font-weight: 600 !important;
+  }
+  .navbar-toggler {
+    border: none !important;
+  }
+  .navbar-toggler:focus {
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .profileIcon,
+  .logoutIcon {
+    display: none;
+  }
+  .offcanvas-body .nav-link {
+  padding: 12px 0;
+  font-size: 16px;
+}
+
+.offcanvas-body .nav-link svg {
+  margin-right: 6px;
+}
+.customOffcanvasBelowHeader {
+  width: 260px !important;
+}
+.activeMenu {
+  color: #1e90ff !important;
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  color: #1e90ff;
+}
+}

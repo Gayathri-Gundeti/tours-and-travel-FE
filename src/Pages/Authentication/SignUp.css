@@ -1,0 +1,63 @@
+.signUpContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Jost", sans-serif;
+}
+
+.signSubContainer {
+  width: 500px;
+  max-width: 500px;
+  border: 1px solid rgb(208, 209, 209);
+  background-color: #f1f7fc;
+  padding: 20px;
+  border-radius: 10px;
+}
+.signTitle {
+  font-size: 25px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.signInputGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.signInput label {
+  font-size: 16px;
+  font-weight: 400;
+}
+.signInput input {
+  background-color: white;
+  border: 1px solid #e8e9ea;
+  outline: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 400;
+  width: 100%;
+  padding: 8px;
+}
+.radioGroup {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.radioGroup input {
+  width: auto;
+  margin-right: 5px;
+}
+.btnSignUp button {
+  border: none;
+  background-color: #1e90ff;
+  color: white;
+  font-size: 16px;
+  padding: 8px 20px;
+  border-radius: 5px;
+  font-weight: 500;
+  width: 100%;
+}

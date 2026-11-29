@@ -1,0 +1,71 @@
+.footerContainer {
+  font-family: "Jost", sans-serif;
+  background-color: #f1f7fc;
+  padding: 25px !important;
+}
+.footerGrid {
+  display: grid;
+  grid-template-columns: 4fr 4fr 4fr;
+
+}
+.footerLogo {
+  /* width: 50px; */
+  /* border-radius: 10px;
+  object-fit: contain; */
+  font-size: 20px;
+  font-weight: 500;
+}
+.footerMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.footerMenu span:hover {
+  color: #1e90ff;
+  text-decoration: underline;
+}
+.followText {
+  font-size: 16px;
+  font-weight: 500;
+  color: black;
+}
+.footerIcons {
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+.footerIcons span {
+  font-size: 25px;
+}
+.footerIcons span:hover {
+  color: #1e90ff;
+}
+.copyContainer{
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 0px;
+      font-family: "Jost", sans-serif;
+}
+
+@media screen and (max-width:556px){
+  .footerMenu{
+    font-size: 14px;
+    gap: 10px;
+  }
+  .followText{
+    font-size: 14px;
+  }
+  .footerIcons span{
+    font-size: 20px;
+  }
+  .copyContainer{
+    font-size: 12px;
+    font-weight: 400;
+  }
+}
